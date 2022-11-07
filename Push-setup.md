@@ -49,17 +49,14 @@ On the "Mobile Push" tab, click the cog icon in the row for Android and in the p
 ```
 
  3. in the /Assets/Plugins/Android/launcherTemplate.gradle file uncomment:
-  ```groovy
-        // implementation platform('com.google.firebase:firebase-bom:28.2.0')
-        // implementation 'com.google.firebase:firebase-messaging'
-```
-and
 ```groovy
-// apply plugin: 'com.google.gms.google-services'
+ // implementation platform('com.google.firebase:firebase-bom:28.2.0')
+ // implementation 'com.google.firebase:firebase-messaging'
+
+ ...
+        
+ // apply plugin: 'com.google.gms.google-services'
 ```
-at the end of the file
-
-
 
 ## ************** iOS **************
 
