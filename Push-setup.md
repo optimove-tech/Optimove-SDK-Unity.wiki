@@ -39,7 +39,7 @@ Access your Mobile Marketing UI and select your app, then select Messaging, Conf
 
 On the "Mobile Push" tab, click the cog icon in the row for Android and in the popup when prompted enter the credentials for FCM.
 
-### Integrate SDK components with your Android project
+### Update your Unity project
 
  1. Add `google-services.json` file from your Firebase app 'General' settings to the /Assets/OptimoveConfigFiles folder of your Unity 
    project.
