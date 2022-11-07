@@ -41,14 +41,14 @@ On the "Mobile Push" tab, click the cog icon in the row for Android and in the p
 
 ### Update your Unity project
 
- 1. Add `google-services.json` file from your Firebase app 'General' settings to the /Assets/OptimoveConfigFiles folder of your Unity 
+ 1. Add `google-services.json` file from your Firebase app 'General' settings to the `/Assets/OptimoveConfigFiles` folder of your Unity 
    project.
- 2. in the /Assets/Plugins/Android/baseProjectTemplate.gradle file uncomment: 
+ 2. in the `/Assets/Plugins/Android/baseProjectTemplate.gradle` file uncomment: 
 ```groovy 
  // classpath 'com.google.gms:google-services:4.3.14' 
 ```
 
- 3. in the /Assets/Plugins/Android/launcherTemplate.gradle file uncomment:
+ 3. in the `/Assets/Plugins/Android/launcherTemplate.gradle` file uncomment:
 ```groovy
  // implementation platform('com.google.firebase:firebase-bom:28.2.0')
  // implementation 'com.google.firebase:firebase-messaging'
