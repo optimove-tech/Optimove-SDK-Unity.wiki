@@ -1,7 +1,7 @@
 ## Difference between Visitors & Customers
 
 ### Visitor
-- Once the user has downloaded the application and the *OptimoveSDK* for Android has run for the first time, the user is considered a *visitor*, i.e., an unidentified visitor
+- Once the user has downloaded the application and the the SDK has run for the first time, the user is considered a *visitor*, i.e., an unidentified visitor
 - This visitor id is created by the Optimove SDK for each user who enters your application
 
 ### Customer
