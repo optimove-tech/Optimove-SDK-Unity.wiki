@@ -1,6 +1,6 @@
 
 # Initialization
-To add the Optimove Unity plugin to your project download optimove.unitypackage from the Artifacts folder on this repository and import it to your Unity project. 
+To add the Optimove Unity plugin to your project download Optimove.unitypackage from the Artifacts folder on this repository and import it to your Unity project. 
 Depending on which features were enabled for your app you will be able to retreive the following credentials from your Mobile Marketing UI:
 
 - **YOUR_OPTIMOVE_CREDENTIALS** – Your unique SDK token in order to identify your Optimove tenant
