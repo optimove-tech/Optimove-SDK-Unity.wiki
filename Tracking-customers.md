@@ -25,28 +25,28 @@
 Once the user successfully creates an account, they become a recognized customer.
 Use one of the following functions accordingly:
 
-- `setUserId` method and pass the `User Id` when an **"email address" is not** available:
+- `SetUserId` method and pass the `User Id` when an **"email address" is not** available:
 
 ```C#
-Optimove.Shared.setUserId("YOUR_CUSTOMERS_USER_ID");
+Optimove.Shared.SetUserId("YOUR_CUSTOMERS_USER_ID");
 ```
 
-- `registerUser` method and pass the `User Id` when an **"email address" is** available:
+- `RegisterUser` method and pass the `User Id` when an **"email address" is** available:
 
 ```C#
-Optimove.Shared.registerUser("YOUR_CUSTOMERS_USER_ID", "YOUR_CUSTOMERS_EMAIL");
+Optimove.Shared.RegisterUser("YOUR_CUSTOMERS_USER_ID", "YOUR_CUSTOMERS_EMAIL");
 ```
 
-> **Important Note:** We recommend apps to send the SDK the `User Id` **every time** the app starts. It increases the chances of successful tracking of already existing end users. The SDK blocks multiple calls with the same `User Id` and/or `Email`, so it's perfectly safe to call `setUserId`/`registerUser` every time the app starts.
+> **Important Note:** We recommend apps to send the SDK the `User Id` **every time** the app starts. It increases the chances of successful tracking of already existing end users. The SDK blocks multiple calls with the same `User Id` and/or `Email`, so it's perfectly safe to call `SetUserId`/`RegisterUser` every time the app starts.
 
 ## Encrypting SDK ID
 If you will be sending an encrypted SDK ID, please follow the steps in [Reporting encrypted CustomerIDs](https://github.com/optimove-tech/Reporting-Encrypted-CustomerID)
 s
 ## Sending emails only to Identified Visitors (none customers)
-To send emails to users who are not customers, call the `setUserEmail` method accordingly:
-```dart
-Optimove.Shared.setUserEmail("YOUR_CUSTOMERS_EMAIL");
+To send emails to users who are not customers, call the `SetUserEmail` method accordingly:
+```C#
+Optimove.Shared.SetUserEmail("YOUR_CUSTOMERS_EMAIL");
 ```
 
 
-> **Important Note:** The SDK blocks multiple calls with the same `Email`, so it's perfectly safe to call `setUserEmail` every time the app starts.
+> **Important Note:** The SDK blocks multiple calls with the same `Email`, so it's perfectly safe to call `SetUserEmail` every time the app starts.
