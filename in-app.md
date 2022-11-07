@@ -26,7 +26,7 @@ Optimove.Shared.InAppUpdateConsent(true);
 The following sample code shows how to use Optimove to control the in-app buttons:
 
 ```C#
-Optimove.Shared.SetInAppDeeplinkHandler((inAppButtonPress buttonPress) => {
+Optimove.Shared.SetInAppDeeplinkHandler((InAppButtonPress buttonPress) => {
     // Called when a user taps on an in-app button
 });
 ```
