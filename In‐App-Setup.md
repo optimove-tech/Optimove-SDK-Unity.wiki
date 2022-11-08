@@ -1,4 +1,4 @@
-## Additional project configuration
+# Additional project configuration
 
 Add `inAppConsentStrategy` to your `optimove.json` along previously added credentials:
 
@@ -17,7 +17,7 @@ Setting `inAppConsentStrategy` to `explicit-by-user` will give you the option to
 Optimove.Shared.InAppUpdateConsent(true);
 ```
 
-## Deep-linking for In-App
+# Deep-linking for In-App
 
 The following sample code shows how to use Optimove to control the in-app buttons:
 
@@ -27,7 +27,7 @@ Optimove.Shared.SetInAppDeeplinkHandler((InAppButtonPress buttonPress) => {
 });
 ```
 
-## Using the In-App Inbox
+# Using the In-App Inbox
 
 In-app messages can optionally be persisted in a user-level inbox for later retrieval. This allows you to build features such as loyalty rewards or expiring coupons into your app. Regardless of whether they are stored in the inbox, the maximum amount of in-apps stored on a device is 50 (the oldest messages exceeding this limit will be evicted).
 
