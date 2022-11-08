@@ -4,6 +4,11 @@
 - Once the user has downloaded the application and the the SDK has run for the first time, the user is considered a *visitor*, i.e., an unidentified visitor
 - This visitor id is created by the Optimove SDK for each user who enters your application
 
+To get the visitor id of a user use `GetVisitorId` method:
+```C#
+string visitorId = Optimove.Shared.GetVisitorId();
+```
+
 ### Customer
 - Once the user creates an account or logs in to the application and receives your application's unique identifier, they become customers
 - This customer ID (also known as SDK ID) is also your Optimove's customer's unique identifier (e.g email address, numeric id, etc)
@@ -35,6 +40,11 @@ Optimove.Shared.SetUserId("YOUR_CUSTOMERS_USER_ID");
 
 ```C#
 Optimove.Shared.RegisterUser("YOUR_CUSTOMERS_USER_ID", "YOUR_CUSTOMERS_EMAIL");
+```
+
+To detach a user from his registration use `SignOutUser` method:
+```C#
+Optimove.Shared.SignOutUser();
 ```
 
 > **Important Note:** We recommend apps to send the SDK the `User Id` **every time** the app starts. It increases the chances of successful tracking of already existing end users. The SDK blocks multiple calls with the same `User Id` and/or `Email`, so it's perfectly safe to call `SetUserId`/`RegisterUser` every time the app starts.
