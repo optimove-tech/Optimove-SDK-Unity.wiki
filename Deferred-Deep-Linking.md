@@ -8,7 +8,7 @@ To enable Deferred Deep Linking update your `optimove.json`:
 }
 ```
 
-### Android
+#### Android
 
 Next, modify `/Assets/Plugins/Android/AndroidManifest.xml` to uncomment the following:
 
@@ -25,7 +25,7 @@ Next, modify `/Assets/Plugins/Android/AndroidManifest.xml` to uncomment the foll
 
 > Note that setting `android:autoVerify="true"` will verify ownership of the domain, so, instead of offering a list of apps to select from your app will open automatically. No further actions are needed to enable this.
 
-### iOS
+#### iOS
 
 DDL configuration is done automatically based on updated `optimove.json`. No additional steps required.
 
