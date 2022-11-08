@@ -31,7 +31,7 @@ Optimove.Shared.SetInAppDeeplinkHandler((InAppButtonPress buttonPress) => {
 
 In-app messages can optionally be persisted in a user-level inbox for later retrieval. This allows you to build features such as loyalty rewards or expiring coupons into your app. Regardless of whether they are stored in the inbox, the maximum amount of in-apps stored on a device is 50 (the oldest messages exceeding this limit will be evicted).
 
-### Retrieve messages
+### Retrieve messages and present 1st
 
 To retrieve a list of messages from the user's inbox and present the first in the list, see the following example:
 
