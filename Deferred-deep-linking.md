@@ -1,5 +1,5 @@
 
-## Project setup
+## Additional project configuration
 
 To enable deferred deep linking add your subdomain to the defferedDeepLinkingHost  in your `optimove.json`:
 ```json
