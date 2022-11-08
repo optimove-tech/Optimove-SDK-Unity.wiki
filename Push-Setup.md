@@ -5,7 +5,7 @@ Optimove SDK provides all functionality to handle push registration & notificati
 ### Android
 
  1. Add `google-services.json` file from your Firebase app 'General' settings to the `/Assets/OptimoveConfigFiles` folder of your Unity 
-   project. See below how to obtain it.
+   project. See below how to obtain the json.
  2. in the `/Assets/Plugins/Android/baseProjectTemplate.gradle` file uncomment: 
 ```groovy 
  // classpath 'com.google.gms:google-services:4.3.14' 
