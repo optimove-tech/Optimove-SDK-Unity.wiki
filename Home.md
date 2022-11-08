@@ -15,7 +15,7 @@ In this guide we will discuss the steps to implement the Optimove Unity SDK for 
 ### Mobile Messaging
 
 1. [Push Setup](https://github.com/optimove-tech/Optimove-SDK-Unity/wiki/push-setup)
-2. [In-App Setup](https://github.com/optimove-tech/Optimove-SDK-Unity/wiki/in-app)
+2. [In-App Setup](https://github.com/optimove-tech/Optimove-SDK-Unity/wiki/In%E2%80%90App-Setup)
 3. [Deferred Deep Linking](https://github.com/optimove-tech/Optimove-SDK-Unity/wiki/deferred-deep-linking)
 4. [Testing](https://github.com/optimove-tech/Optimove-SDK-Unity/wiki/testing-troubleshooting)
 
