@@ -41,22 +41,22 @@ To retrieve a list of messages from the user's inbox and present the first in th
 
 ```C#
 List<InAppInboxItem> items = Optimove.Shared.InAppGetInboxItems();
+Optimove.Shared.InAppPresentInboxMessage(items[0]);
 ```
-
 ### Mark as read
 
 To mark a single or all inbox messages as read:
 
 ```C#
 //single
- int targetId = 0(for example); 
- List<InAppInboxItem> items = Optimove.Shared.InAppGetInboxItems();
-        foreach (var item in items) {
-            if (item.Id == targetId){
-                bool result = Optimove.Shared.InAppMarkAsRead(item);
-                break;
-            }
-        }
+int targetId = 0(for example); 
+List<InAppInboxItem> items = Optimove.Shared.InAppGetInboxItems();
+foreach (var item in items) {
+  if (item.Id == targetId){
+    bool result = Optimove.Shared.InAppMarkAsRead(item);
+    break;
+  }
+}
 
 //all
 Optimove.Shared.MarkAllInboxItemsAsRead();
@@ -67,14 +67,14 @@ Optimove.Shared.MarkAllInboxItemsAsRead();
 You can also delete an in-app message from inbox:
 
 ```C#
-        int targetId = 0 (for example);
-        List<InAppInboxItem> items = Optimove.Shared.InAppGetInboxItems();
-        foreach (var item in items) {
-            if (item.Id == targetId){
-                bool result = Optimove.Shared.InAppDeleteMessageFromInbox(item);
-                break;
-            }
-        }
+int targetId = 0 (for example);
+List<InAppInboxItem> items = Optimove.Shared.InAppGetInboxItems();
+foreach (var item in items) {
+  if (item.Id == targetId){
+    bool result = Optimove.Shared.InAppDeleteMessageFromInbox(item);
+    break;
+  }
+}
 ```
 
 ### Inbox updated handler
@@ -100,7 +100,7 @@ Optimove.Shared.SetOnInboxUpdatedHandler(() => {
 You can retrieve an inbox summary as follows:
 
 ```C#
- Optimove.Shared.GetInboxSummaryAsync((InAppInboxSummary summary) => {
+Optimove.Shared.GetInboxSummaryAsync((InAppInboxSummary summary) => {
             //use summary
         });
 ```
