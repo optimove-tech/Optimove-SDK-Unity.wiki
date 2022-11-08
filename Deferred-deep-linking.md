@@ -32,7 +32,7 @@ and replace unity-example-optimove with your subdomain
 
 
 
-## ************** Typescript / Javascript **************
+## ************** C# **************
 
 Finally, configure a deep link handler:
 ```C#
