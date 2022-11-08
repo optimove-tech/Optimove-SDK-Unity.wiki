@@ -79,3 +79,7 @@ Optimove.Shared.SetPushReceivedHandler((PushMessage push) => {
     // Called when a push is received with your app in the foreground
 });
 ```
+To unregister from push notifications call
+```C#
+Optimove.Shared.PushUnregister();
+```
