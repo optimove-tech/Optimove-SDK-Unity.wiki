@@ -1,4 +1,4 @@
-## Enabling In-App Messages
+## Additional project configuration
 
 As mentioned in the initialization section In-App messaging is configured during initialization.
 
