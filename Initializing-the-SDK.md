@@ -25,7 +25,7 @@ Optimove Unity SDK is distributed as a Unity package for importing into your pro
 }
 ```
 
-## Android
+### Android
 In Player Settings verify (it should be set automatically):
 - Custom gradle main template set to `Plugins/Android/mainTemplate.gradle`,
 - Custom gradle launcher template set to `Plugins/Android/launcherTemplate.gradle`
@@ -33,11 +33,11 @@ In Player Settings verify (it should be set automatically):
 - Custom main manifest set to `Plugins/Android/AndroidManifest.xml`.
 - For 2020.3+ make sure custom gradle properties template set to `Plugins/Android/gradleTemplate.properties`
 
-## iOS
+### iOS
 
 TODO
 
-## C#
+# Usage
 
 In your Unity code, you can now import & use Optimove features:
 
