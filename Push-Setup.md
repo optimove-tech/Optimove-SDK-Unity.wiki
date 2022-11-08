@@ -1,10 +1,32 @@
-# Configuration
-
 Optimove SDK provides all functionality to handle push registration & notifications using FCM and APNS.
 
-## ************** Android **************
+# Additional project configuration
 
-To integrate into your Android project, you have to complete the following steps:
+### Android
+
+ 1. Add `google-services.json` file from your Firebase app 'General' settings to the `/Assets/OptimoveConfigFiles` folder of your Unity 
+   project. See below how to obtain it.
+ 2. in the `/Assets/Plugins/Android/baseProjectTemplate.gradle` file uncomment: 
+```groovy 
+ // classpath 'com.google.gms:google-services:4.3.14' 
+```
+ 3. in the `/Assets/Plugins/Android/launcherTemplate.gradle` file uncomment:
+```groovy
+ // implementation platform('com.google.firebase:firebase-bom:28.2.0')
+ // implementation 'com.google.firebase:firebase-messaging'
+
+ ...
+        
+ // apply plugin: 'com.google.gms.google-services'
+```
+
+### iOS
+
+TODO:
+
+# Platform configuration
+
+## Android
 
 ### Set up a Firebase Project & enable FCM
 
@@ -39,29 +61,11 @@ Access your Mobile Marketing UI and select your app, then select Messaging, Conf
 
 On the "Mobile Push" tab, click the cog icon in the row for Android and in the popup when prompted enter the credentials for FCM.
 
-### Update your Unity project
 
- 1. Add `google-services.json` file from your Firebase app 'General' settings to the `/Assets/OptimoveConfigFiles` folder of your Unity 
-   project.
- 2. in the `/Assets/Plugins/Android/baseProjectTemplate.gradle` file uncomment: 
-```groovy 
- // classpath 'com.google.gms:google-services:4.3.14' 
-```
+## iOS
 
- 3. in the `/Assets/Plugins/Android/launcherTemplate.gradle` file uncomment:
-```groovy
- // implementation platform('com.google.firebase:firebase-bom:28.2.0')
- // implementation 'com.google.firebase:firebase-messaging'
-
- ...
-        
- // apply plugin: 'com.google.gms.google-services'
-```
-
-## ************** iOS **************
-TODO
-
-## ************** C#  **************
+### TODO
+# Usage examples (C#)
 
 To register for push notifications call: 
 ```C#
