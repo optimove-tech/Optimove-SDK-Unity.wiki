@@ -4,7 +4,7 @@ Welcome to the Optimove-SDK-Unity wiki!
 
 # Integration Guide
 
-In this guide we will discuss the steps to implement the Optimove Unity SDK for your application.
+In this guide we will discuss the steps to integrate the Optimove Unity SDK with your application.
 
 ### Setup
 
