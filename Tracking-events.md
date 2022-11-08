@@ -20,6 +20,6 @@ Once you and the Optimove Product Integration Team have reviewed your use cases,
 
 To track custom events, call the `ReportEvent` method with nullable event parameters:
 ```C#
-Optimove.Shared.ReportEvent("eventName", "{ param1: "value1", ...}");
+Optimove.Shared.ReportEvent("eventName", { param1: "value1", ...});
 ```
-when the second parameter "{ param1: "value1", ...}" is a stringified JSON.
+where the second parameter "{ param1: "value1", ...}" is a Dictionary.
