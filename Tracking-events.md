@@ -22,4 +22,4 @@ To track custom events, call the `ReportEvent` method with nullable event parame
 ```C#
 Optimove.Shared.ReportEvent("eventName", { param1: "value1", ...});
 ```
-where the second parameter "{ param1: "value1", ...}" is a Dictionary.
+where the second parameter "{ param1: "value1", ...}" is of type Dictionary<string, object>.
