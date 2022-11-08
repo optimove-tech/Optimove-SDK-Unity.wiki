@@ -4,8 +4,7 @@ Add `inAppConsentStrategy` to your `optimove.json` along previously added creden
 
 ```json
 {
-  "optimoveCredentials": "YOUR_OPTIMOVE_CREDENTIALS",
-  "optimobileCredentials": "YOUR_OPTIMOVE_MOBILE_CREDENTIALS",
+  ...
   "inAppConsentStrategy": "in-app-disabled|auto-enroll|explicit-by-user",
 }
 ```
