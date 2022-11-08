@@ -20,7 +20,7 @@ Once you and the Optimove Product Integration Team have reviewed your use cases,
 
 To track custom events, call the `ReportEvent` method with nullable event parameters:
 ```C#
-Dictionary<string, string> parameters = new Dictionary<string, string>()
+Dictionary<string, object> parameters = new Dictionary<string, object>()
 {
     {"key", "value"},
 };
