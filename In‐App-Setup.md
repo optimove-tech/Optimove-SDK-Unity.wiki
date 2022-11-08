@@ -1,8 +1,6 @@
 ## Additional project configuration
 
-As mentioned in the initialization section In-App messaging is configured during initialization.
-
-Your `optimove.json` file should look something like this:
+Add `inAppConsentStrategy` to your `optimove.json` along previously added credentials:
 
 ```json
 {
