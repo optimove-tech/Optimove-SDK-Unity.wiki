@@ -36,7 +36,7 @@ In Player Settings verify (it should be set automatically):
 ### iOS
 
 1. Add all xcframeworks from `Artifacts` folder to `Assets/.OptimoveNativeAssets`. The xcframeworks will be automatically added when the project is built.
-2. Build project. Make sure New Build System in Xcode is enabled.
+2. Build project. Verify New Build System in Xcode is enabled.
 
 # Usage
 
