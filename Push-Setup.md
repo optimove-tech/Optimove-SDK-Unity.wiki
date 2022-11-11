@@ -22,7 +22,7 @@ Optimove SDK provides all functionality to handle push registration & notificati
 
 ### iOS
 
-TODO:
+No additional steps needed.
 
 # Platform configuration
 
@@ -64,7 +64,24 @@ On the "Mobile Push" tab, click the cog icon in the row for Android and in the p
 
 ## iOS
 
-### TODO
+### Generate credentials
+
+In order to generate a P8 key for Apple services first access your account at `https://developer.apple.com/` and select 'Certificates, Identifiers & Profiles', then select 'Keys' on the left.
+
+<img width="1278" alt="apple-keys" src="https://user-images.githubusercontent.com/106683327/193060264-70b0b1ff-6b3f-4bd6-a728-28340c8967ff.png">
+
+Select 'Create a Key' and on the form 'Register a New Key' enter a meaningful name such as 'APNS Access Key' and check the 'Enable' checkbox for 'Apple Push Notifications service (APNs)', click 'Continue'.
+
+<img width="1229" alt="register-key" src="https://user-images.githubusercontent.com/106683327/193060578-f848bb97-bb87-4ab9-b8f2-a7e75e042ced.png">
+
+On the confirmation screen double check the APNs enablement is set then click 'Register'
+
+On the final screen take note of your KeyID and download the key. Note that you can only download the key once, if lost the key must be revoked and re-created.
+
+Downloading the key will save a `.p8` file with the access credentials.
+
+You now have all the details to configure your Mobile Messaging UI. Select your app, expand 'Messaging' in the left menu, select 'Configuration' and click the cog next to the Apple icon. Select APNs P8 and select your file, enter your other details and click 'Configure'.
+
 # Usage examples (C#)
 
 To register for push notifications call: 
