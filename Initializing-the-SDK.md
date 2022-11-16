@@ -1,7 +1,7 @@
 # Repository structure
 
 This repository contains 3 folders:
-1. `Artifacts` has everything necessary to integrate with Optimove Unity SDK. This includes `Optimove.unitypackage` and `xcframeworks` required if integrating with iOS.
+1. `Artifacts` has everything necessary to integrate with Optimove Unity SDK. This includes `Optimove.unitypackage` and `OptimoveNativeAssets~` required if integrating with iOS.
 2. `unity-sdk` contains a Unity project used to create `Optimove.unitypackage`.
 3. `ExampleApp` is an example project with imported `Optimove.unitypackage`. All you need to do to run it is adding credentials.
 
@@ -35,7 +35,7 @@ In Player Settings verify (it should be set automatically):
 
 ### iOS
 
-1. Add all xcframeworks from `Artifacts` folder to `Assets/.OptimoveNativeAssets`. The xcframeworks will be automatically added when the project is built.
+1. Move `Artifacts/OptimoveNativeAssets~` from `Artifacts` folder to `Assets/` folder. The xcframeworks will be automatically added when the project is built.
 2. Build project. Verify New Build System in Xcode is enabled.
 
 # Usage
