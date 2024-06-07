@@ -55,9 +55,9 @@ If you have multiple App projects (for example, one for production and one for s
 
 > Please note it is the Google Service Account private key JSON file that needs to be uploaded to your mobile UI, not the Google Services JSON file you include in your app project.
 
-### Configure Push in your Mobile Marketing UI
+### Configure Push in your Optimove UI
 
-Access your Mobile Marketing UI and select your app, then select Messaging, Configuration.
+Access your Optimove UI and select your app, then select Messaging, Configuration.
 
 Access your Optimove dashboard and select 'Settings' then under the 'OptiMobile' section, select 'Mobile Push Config'
 
